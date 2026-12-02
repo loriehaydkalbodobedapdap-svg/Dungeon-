@@ -1,0 +1,12 @@
+name = "pixel-crypt"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lorie"
+database_id = "7ff9019a-7907-4ea1-b9b4-63679ea1811e"
